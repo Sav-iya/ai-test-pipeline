@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TC001",
+    "title": "Valid Email/Password",
+    "preconditions": "User has a valid email address and password.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Enter the valid email address and password.",
+      "Click the login button."
+    ],
+    "expected_result": "The user should be logged in successfully with the provided credentials.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC002",
+    "title": "Invalid Email/Password",
+    "preconditions": "User has an invalid email address or password.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Enter the invalid email address and password.",
+      "Click the login button."
+    ],
+    "expected_result": "The user should receive an error message indicating that the credentials are incorrect.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC003",
+    "title": "Empty Email/Password",
+    "preconditions": "User has left both email address and password fields empty.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Enter only the email address, leaving the password field blank.",
+      "Click the login button."
+    ],
+    "expected_result": "The user should receive an error message indicating that the credentials are incomplete.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC004",
+    "title": "Valid Email/Reset Password",
+    "preconditions": "User has a valid email address and password, with access to the forgotten password feature.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the forgot password button.",
+      "Enter the valid email address and follow the reset password instructions."
+    ],
+    "expected_result": "The user should receive a link to reset their password via email, allowing them to regain access to the account.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC005",
+    "title": "Invalid Email/Reset Password",
+    "preconditions": "User has an invalid email address or password, with access to the forgotten password feature.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the forgot password button.",
+      "Enter the invalid email address and follow the reset password instructions."
+    ],
+    "expected_result": "The user should receive an error message indicating that the credentials are incorrect, preventing them from resetting their password.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC006",
+    "title": "Network Errors During Password Reset",
+    "preconditions": "User has a valid email address and password, with access to the forgotten password feature, in an environment with network connectivity issues.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the forgot password button.",
+      "Attempt to enter the valid email address and follow the reset password instructions while in a network error state."
+    ],
+    "expected_result": "The user should receive an error message indicating that the network connection is unavailable, preventing them from resetting their password.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC007",
+    "title": "Successful Google Login",
+    "preconditions": "User has a valid Google account and has enabled Google login in the mobile app.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the Google login button.",
+      "Enter the valid Google credentials."
+    ],
+    "expected_result": "The user should be logged in successfully with their Google credentials.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC008",
+    "title": "Failed Google Login (invalid credentials)",
+    "preconditions": "User has a valid Google account but invalid login credentials, or an invalid Google account configuration.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the Google login button.",
+      "Enter incorrect Google credentials."
+    ],
+    "expected_result": "The user should receive an error message indicating that the login credentials are invalid.",
+    "tag": "automate"
+  },
+  {
+    "id": "TC009",
+    "title": "Error Handling on Google Login Failure",
+    "preconditions": "User has a valid Google account but invalid login credentials, or an invalid Google account configuration.",
+    "steps": [
+      "Open the mobile app's login screen.",
+      "Click on the Google login button.",
+      "Enter incorrect Google credentials while the network connection is stable."
+    ],
+    "expected_result": "The user should receive a meaningful error message with instructions on how to resolve the issue, allowing them to try again or seek alternative login methods.",
+    "tag": "automate"
+  }
+]

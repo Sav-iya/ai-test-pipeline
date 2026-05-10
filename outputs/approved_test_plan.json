@@ -1,0 +1,36 @@
+{
+  "scope": "Login screen of a mobile app with email, password, Google login, and forgot password flow",
+  "risk_areas": [
+    "Google login integration",
+    "Forgot password flow"
+  ],
+  "coverage_matrix": [
+    {
+      "Feature": "Email Login",
+      "Test Scenarios": [
+        "Valid Email/Password",
+        "Invalid Email/Password",
+        "Empty Email/Password"
+      ]
+    },
+    {
+      "Feature": "Password Reset Flow",
+      "Test Scenarios": [
+        "Valid Email/Reset Password",
+        "Invalid Email/Reset Password",
+        "Network Errors"
+      ]
+    },
+    {
+      "Feature": "Google Login Integration",
+      "Test Scenarios": [
+        "Successful Google Login",
+        "Failed Google Login (invalid credentials)",
+        "Error Handling on Google Login Failure"
+      ]
+    }
+  ],
+  "test_approach": "Mixed",
+  "entry_criteria": "All test environments are stable and fully functional before testing begins.",
+  "exit_criteria": "Testing is complete and all test cases have been executed, or a predetermined number of cycles have been completed."
+}
